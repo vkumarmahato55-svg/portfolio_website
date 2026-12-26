@@ -1,0 +1,7 @@
+.nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav-row{display:flex;align-items:center;gap:12px;height:72px}
+.logo{display:flex;align-items:center;gap:8px;margin-right:auto;font-weight:800;font-size:.85rem;line-height:1.2}.logo b{color:var(--red);font-size:1.6rem}.logo small{display:block;color:var(--muted);font-weight:400}
+.nav nav{display:flex;gap:18px;margin-right:auto;font-size:.85rem;font-weight:600}
+.nav nav a.active,.nav nav a:hover{color:var(--red)}.burger{display:none}
+@media(max-width:1040px){.burger{display:grid}.nav-cv{display:none}.nav nav{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;background:var(--bg);padding:20px 4%;border-bottom:1px solid var(--line)}.nav nav.open{display:flex}}
+@media(max-width:420px){.logo span{display:none}}

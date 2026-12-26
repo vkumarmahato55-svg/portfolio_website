@@ -1,0 +1,1 @@
+.grid.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr))}.project img{width:100%;aspect-ratio:16/9;object-fit:cover}.project .actions a:hover{color:var(--red)}

@@ -1,0 +1,2 @@
+.timeline{list-style:none;margin:32px 0 0 8px;border-left:2px solid var(--line)}.timeline li{position:relative;padding:0 0 32px 28px}
+.timeline li::before{content:'';position:absolute;left:-8px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--red)}.timeline time{color:var(--red);font-weight:600}
